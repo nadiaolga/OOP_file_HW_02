@@ -37,26 +37,6 @@ def read_cook_book(file_path):
                     'measure': measure
                 }
 
-                # 5. Если параметров больше 3, сохраняем их как примечание!
-                # if len(lines_extra := parts[3:]):
-                #     ingredient_dict['notes'] = ", ".join(lines_extra)
-
-                # 5. Дополнительные параметры (если будут в файле)
-                # lines_extra = parts[3:]
-                #
-                # if len(lines_extra):
-                #     ingredient_dict['notes'] = ", ".join(lines_extra)
-
-                # for _ in range(ingredient_count):
-                #     ingredient_line = book_file.readline().strip()
-                #     name, quantity, measure = ingredient_line.split(' | ')
-                #
-                #     ingredients_list.append({
-                #         'ingredient_name': name,
-                #         'quantity': int(quantity),
-                #         'measure': measure
-                #     })
-
                 ingredients_list.append(ingredient_dict)
 
             cook_book[dish_name] = ingredients_list
